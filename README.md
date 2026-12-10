@@ -30,6 +30,7 @@ O **ERP Ballet Studio** nasceu para digitalizar e auditar toda a operação de u
 | **Início da Codificação** | 17 de janeiro de 2026 |
 | **Prazo Alvo (MVP 1.0)** | 30 de junho de 2026 |
 | **Stack Alvo** | React + TypeScript + Tailwind CSS + Node.js/Express + PostgreSQL |
+| **Ambiente de Teste** | [https://erp-ballet.ai.studio/](https://erp-ballet.ai.studio/) |
 
 ---
 
@@ -191,6 +192,8 @@ O DDL completo encontra-se em `src/data/postgresSchema.ts` (compatível com **Po
 ---
 
 ## 🧪 Módulos Disponíveis neste Hub Interativo
+
+🔗 **Acesse o ambiente de teste online:** [https://erp-ballet.ai.studio/](https://erp-ballet.ai.studio/)
 
 Ao abrir a aplicação, você tem acesso a 5 abas integradas:
 1. **📄 Documento PO/PM & Dev:** Especificação completa com filtros de leitura (Visão Completa, Desenvolvedor Jr, PO & PM, PostgreSQL) e suporte à impressão/PDF.

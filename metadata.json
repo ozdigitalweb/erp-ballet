@@ -1,0 +1,6 @@
+{
+  "name": "ERP Ballet Studio - Hub de Prototipação e Arquitetura",
+  "description": "Documento orientador para PO, PM e Desenvolvedor Jr com especificações de classes OO, banco PostgreSQL, regras de negócio e protótipo interativo das telas do MVP 1.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
